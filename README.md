@@ -64,6 +64,7 @@ AI 技术浪潮正席卷各行各业，在创意和产品领域展现出巨大�
 - [Graphic_Design（平面设计 / 视觉传达）](docs/casebook/Graphic_Design)
   - [AI协助品牌设计：基于双钻模型的实战指南 系列一：调研框架](docs/casebook/Graphic_Design/Brand_Design_with_AI/Brand_Design_with_AI_1.md) @散步
   - [国风动态海报制作指南](docs/casebook/Graphic_Design/Motion_Poster/Motion_Poster.md) @李修齐
+  - [从商品参考图到可印菜单海报](docs/casebook/Graphic_Design/Reference_Photo_Menu_Poster/README.md)
 
 - [UI/UX_Design（用户界面设计 / 用户体验设计）](docs/casebook/UI_UX_Design)
   - [利用 Cursor + MCP 实现 Figma 设计原型图的代码自动化生成](docs/casebook/UI_UX_Design/MCP：figma%20to%20cursor/figma_to_cursor.md) @郭佳宇
